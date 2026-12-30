@@ -1,0 +1,6 @@
+{
+  "name": "ALSHUKRI PLUS",
+  "description": "تطبيق مراسلة اجتماعي فاخر وآمن بنظام موافقة الإدارة والتحقق اليدوي، باللون الأسود والفضي مع دعم كامل للغة العربية واتجاه RTL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
